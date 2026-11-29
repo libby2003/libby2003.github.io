@@ -1,0 +1,19 @@
+# 網站基本設定（改完 push 後約 1 分鐘生效）
+title: Libby 的研究筆記
+description: 作品與學習筆記
+lang: zh-TW
+url: "https://libby2003.github.io"
+baseurl: ""
+theme: minima
+timezone: Asia/Taipei
+
+# 首頁上方導覽列要顯示的頁面
+header_pages:
+  - about.md
+
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+exclude:
+  - 新增文章教學.md
+  - README.md

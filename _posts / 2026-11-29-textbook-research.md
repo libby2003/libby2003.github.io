@@ -1,6 +1,3 @@
-cd "/Users/elizabeth/claude prac/libby2003.github.io"
-touch _posts/2026-11-29-textbook-research.md
-open -e _posts/2026-11-29-textbook-research.md
 ---
 layout: post
 title: "台灣戒嚴時期教科書"
